@@ -1,0 +1,77 @@
+# Brief Observations – Question 1
+
+## Command 1: whoami
+
+**Command:**
+```bash
+whoami
+```
+
+**Observation:**
+
+The `whoami` command displays the username of the currently logged-in user. It confirmed that the active user is **codespace**. This command is useful for verifying the current user account before performing system administration tasks. The command executed successfully without any errors.
+
+---
+
+## Command 2: id
+
+**Command:**
+```bash
+id
+```
+
+**Observation:**
+
+The `id` command displays the User ID (UID), Group ID (GID), and all groups associated with the current user. The output showed that the **codespace** user belongs to several groups, including docker, python, and ssh. This information helps verify user permissions and access rights. The command completed successfully.
+
+---
+
+## Command 3: echo \$SHELL
+
+**Command:**
+```bash
+echo $SHELL
+```
+
+**Observation:**
+
+The `echo $SHELL` command displays the default shell currently assigned to the user. The output confirmed that the system is using **/bin/bash**. Bash is the default command-line interpreter used for executing Linux commands and scripts. The command returned the expected result.
+
+---
+
+## Command 4: pwd
+
+**Command:**
+```bash
+pwd
+```
+
+**Observation:**
+
+The `pwd` command displays the absolute path of the current working directory. The output showed that the current directory is **/workspaces/cli-sga**. This command helps users identify their current location in the Linux file system. The command executed successfully.
+
+---
+
+## Command 5: ls -la
+
+**Command:**
+```bash
+ls -la
+```
+
+**Observation:**
+
+The `ls -la` command lists all files and directories, including hidden files, along with detailed information such as permissions and ownership. The output showed the current directory, parent directory, and the hidden **.git** folder. This confirms that the workspace is initialized as a Git repository. The command executed without any issues.
+
+---
+
+## Command 6: ping -c 4 google.com
+
+**Command:**
+```bash
+ping -c 4 google.com
+```
+
+**Observation:**
+
+The `ping` command is used to verify network connectivity by sending ICMP packets to a remote host. In this environment, the command returned **"bash: ping: command not found"**, indicating that the utility is not installed. Therefore, network connectivity could not be verified using this command. This is a limitation of the current GitHub Codespaces environment rather than a network failure.

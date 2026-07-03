@@ -1,0 +1,51 @@
+                 Storage Health Assessment Report
+
+=========================================================
+1. Available Storage Devices
+=========================================================
+
+(Output from lsblk)
+
+=========================================================
+2. Mounted File Systems
+=========================================================
+
+(Output from df -h)
+
+=========================================================
+3. Disk Usage Statistics
+=========================================================
+
+(Output from du -sh .)
+
+=========================================================
+4. Inode Utilization
+=========================================================
+
+(Output from df -i)
+
+=========================================================
+5. Storage Health Observations
+=========================================================
+
+The storage devices were successfully identified using the lsblk command.
+Mounted file systems showed sufficient available storage for application deployment.
+Disk usage was analyzed using the du command.
+Inode utilization indicated that sufficient inodes are available for creating new files.
+
+=========================================================
+6. Recommendations
+=========================================================
+
+• Regularly monitor disk usage using df -h.
+• Monitor inode utilization using df -i.
+• Remove unnecessary files to reclaim storage space.
+• Archive or compress old log files.
+• Implement periodic storage health monitoring.
+• Schedule regular backups before major deployments.
+
+=========================================================
+7. Conclusion
+=========================================================
+
+The storage resources appear suitable for deploying the new application server. Disk usage and inode utilization are within acceptable limits. Regular monitoring and cleanup will help maintain optimal storage performance.

@@ -1,0 +1,79 @@
+                 Secure Project Workspace Report
+
+=========================================================
+1. Directory Structure Created
+=========================================================
+
+ProjectWorkspace/
+├── Documents/
+└── Reports/
+
+The project workspace was created successfully using the mkdir command.
+Both Documents and Reports subdirectories are available for storing project files.
+
+=========================================================
+2. File Permissions Before Modification
+=========================================================
+
+Command:
+ls -ld ProjectWorkspace
+
+Output:
+drwxrwxrwx+ 4 codespace codespace 4096 Jul 3 17:07 ProjectWorkspace
+
+Permission Breakdown:
+Owner  : Read, Write, Execute
+Group  : Read, Write, Execute
+Others : Read, Write, Execute
+
+=========================================================
+3. File Permissions After Modification
+=========================================================
+
+Command:
+chmod 750 ProjectWorkspace
+
+Updated Output:
+drwxr-x---+ 4 codespace codespace 4096 Jul 3 17:07 ProjectWorkspace
+
+Permission Breakdown:
+Owner  : Read, Write, Execute
+Group  : Read, Execute
+Others : No Permission
+
+=========================================================
+4. Ownership Details
+=========================================================
+
+Owner : codespace
+Group : codespace
+
+The project workspace is owned by the current logged-in user and group.
+
+=========================================================
+5. Umask Value Used
+=========================================================
+
+Command:
+umask
+
+Output:
+0022
+
+Meaning:
+The default umask value 0022 removes write permission for the group and others when new files and directories are created.
+
+=========================================================
+6. How Permissions Protect Project Data
+=========================================================
+
+Linux file permissions help prevent unauthorized access to project data.
+The permission value 750 allows only the owner to modify files, while group members can only read and access the directory. Other users have no permissions, improving the security of confidential project files.
+
+=========================================================
+7. Summary
+=========================================================
+
+The secure project workspace was created successfully.
+Permissions were modified from the default settings to a more secure configuration.
+Ownership and umask were verified, ensuring that the workspace follows Linux security best practices.

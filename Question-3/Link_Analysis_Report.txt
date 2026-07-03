@@ -1,0 +1,86 @@
+                 File System and Link Analysis Report
+
+=========================================================
+1. Files Created
+=========================================================
+
+Original File   : original.txt
+Hard Link       : hardlink.txt
+Symbolic Link   : softlink.txt
+
+All files were created successfully for the link analysis experiment.
+
+=========================================================
+2. Inode Numbers
+=========================================================
+
+File Name           Inode Number
+--------------------------------------------
+original.txt        1310801
+hardlink.txt        1310801
+softlink.txt        1310802
+
+Observation:
+The original file and hard link share the same inode number (1310801), indicating that both names refer to the same file. The symbolic link has a different inode number (1310802) because it stores only the pathname of the original file.
+
+=========================================================
+3. Hard Link vs Symbolic Link
+=========================================================
+
+Hard Link
+----------
+• Shares the same inode as the original file.
+• Refers directly to the file's data blocks.
+• Continues to work even if the original filename is deleted.
+• Cannot normally span different file systems.
+
+Symbolic Link
+-------------
+• Has its own unique inode number.
+• Stores the path of the target file.
+• Becomes invalid if the original file is deleted.
+• Can link files across different file systems.
+
+=========================================================
+4. Effect of Deleting the Original File
+=========================================================
+
+Command Executed:
+
+rm original.txt
+
+Results:
+
+hardlink.txt
+------------
+The file remained accessible after deleting original.txt because it points to the same inode and data blocks.
+
+softlink.txt
+------------
+The symbolic link became broken and produced the following error:
+
+cat: softlink.txt: No such file or directory
+
+=========================================================
+5. Metadata Collected Using stat
+=========================================================
+
+The stat command provided the following metadata:
+
+• File Size
+• Inode Number
+• Number of Links
+• Permissions
+• Owner (codespace)
+• Group (codespace)
+• Last Access Time
+• Last Modification Time
+• Last Change Time
+
+The metadata confirmed that original.txt and hardlink.txt shared identical inode numbers and link counts, while softlink.txt had separate metadata because it is a symbolic link.
+
+=========================================================
+6. Conclusion
+=========================================================
+
+The experiment clearly demonstrated the behavior of Linux hard links and symbolic links. Hard links reference the same inode and therefore remain functional even after the original filename is removed. Symbolic links only store the path to the target file and become broken when the original file is deleted. This experiment illustrates the importance of understanding Linux file linking mechanisms for effective file management.

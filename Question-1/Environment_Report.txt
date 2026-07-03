@@ -1,0 +1,74 @@
+                 Linux Environment Verification Report
+
+=========================================================
+1. Username
+=========================================================
+
+codespace
+
+=========================================================
+2. User Groups
+=========================================================
+
+uid=1000(codespace)
+gid=1000(codespace)
+
+Groups:
+1000(codespace)
+985(pipx)
+986(python)
+987(oryx)
+988(golang)
+989(docker)
+990(sdkman)
+991(rvm)
+992(php)
+993(conda)
+994(nvs)
+995(nvm)
+996(hugo)
+1001(ssh)
+
+=========================================================
+3. Current Shell
+=========================================================
+
+/bin/bash
+
+=========================================================
+4. Current Working Directory
+=========================================================
+
+/workspaces/cli-sga
+
+=========================================================
+5. Files and Directories in Workspace
+=========================================================
+
+.
+..
+.git
+
+=========================================================
+6. Network Connectivity Verification
+=========================================================
+
+Command Executed:
+ping -c 4 google.com
+
+Result:
+bash: ping: command not found
+
+Observation:
+The ping utility is not installed in the current GitHub Codespaces environment.
+Therefore, network connectivity could not be verified using the ping command.
+
+=========================================================
+7. Overall Summary
+=========================================================
+
+The Linux environment was successfully verified. The username,
+groups, current shell, working directory, and workspace contents
+were identified successfully. Network verification using the ping
+command could not be completed because the utility is not available
+in the current environment.
